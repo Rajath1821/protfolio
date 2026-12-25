@@ -275,6 +275,19 @@ export const ACHIEVEMENTS_AND_COURSES = {
       subtitle: 'Academic & Project Excellence Recognition',
       detail: 'Awarded Best Performer 2025 for consistent academic dedication and practical project work.',
     },
+    {
+      title: 'Best Project Award – Wastify',
+      subtitle: 'AI & Smart Monitoring Recognition',
+      detail:
+        'Recognized for Wastify, an AI-powered smart bin that sorts dry and wet waste with 95% accuracy using YOLOv8n and tracks bin fill levels live through a web dashboard.',
+    },
+  ],
+  internships: [
+    {
+      role: 'Full Stack Developer Intern',
+      organization: 'CodeLab Systems, Mangalore',
+      description: 'Completed internship focused on full stack web application development.',
+    },
   ],
   courses: [
     {
